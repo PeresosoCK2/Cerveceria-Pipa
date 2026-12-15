@@ -1,28 +1,51 @@
 <!doctype html>
-<html lang="es" class="scroll-smooth dark">
+<html lang="es" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Pipa Cervecería — Rojas, Buenos Aires</title>
+    <title>PIPA BAR — Tu lugar de encuentro en Rojas, Buenos Aires</title>
     <meta
       name="description"
-      content="Cerveza artesanal tirada, cocina al fuego, pizarra de precios y eventos en vivo en Pipa Cervecería, Rojas, Buenos Aires."
-    />
-    <meta property="og:title" content="Pipa Cervecería — Rojas, Buenos Aires" />
-    <meta
-      property="og:description"
-      content="Cerveza artesanal tirada, cocina al fuego, pizarra de precios y eventos en vivo en Pipa Cervecería, Rojas, Buenos Aires."
+      content="PIPA BAR en Av. J. P. Tormey 580, Rojas, Buenos Aires. Tu lugar de encuentro para disfrutar cerveza tirada, gastronomía, eventos y buenos momentos."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="PIPA BAR" />
+    <meta property="og:title" content="PIPA BAR — Tu lugar de encuentro en Rojas, Buenos Aires" />
+    <meta
+      property="og:description"
+      content="Cerveza tirada, burgers smash, tablas para compartir y eventos en Av. J. P. Tormey 580, Rojas."
+    />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="PIPA BAR — Rojas, Buenos Aires" />
+    <meta
+      name="twitter:description"
+      content="Tu lugar de encuentro: bebidas, gastronomía y buenos momentos en Rojas."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BarOrPub",
+        "name": "PIPA BAR",
+        "description": "PIPA - Tu lugar de encuentro. Un espacio para disfrutar bebidas, gastronomía y buenos momentos en Rojas, Buenos Aires.",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. J. P. Tormey 580",
+          "addressLocality": "Rojas",
+          "addressRegion": "Buenos Aires",
+          "addressCountry": "AR"
+        },
+        "servesCuisine": ["Cerveza artesanal", "Hamburguesas", "Tapas"],
+        "priceRange": "$$"
+      }
+    </script>
   </head>
-  <body class="bg-[#0C0B0A] text-[#F5EFE6] antialiased selection:bg-[#E59826]/30 selection:text-[#F5EFE6]">
+  <body class="bg-[#090807] text-white antialiased overflow-hidden selection:bg-[#E59826]/30 selection:text-white">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
